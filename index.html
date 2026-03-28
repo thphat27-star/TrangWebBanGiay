@@ -1,87 +1,207 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>STRIDELA - Bước Đi Khác Biệt</title>
+    <title>STRIDELA - Bước đi khác biệt</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <header>
-        <div class="logo" > <strong>STRIDELA</strong></div>
-        <nav>
-            <a href="#"><strong>Trang chủ</strong></a>
-            <a href="#"><strong>Cửa hàng</strong></a>
-            <a href="#"><strong>Về chúng tôi</strong></a>
-        </nav>
-        <div class="cart" > <img src="/shopping_cart_checkout_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" width="20%" height="20%" alt=""> <strong>Giỏ hàng</strong></div>
-    </header>
-
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>BƯỚC ĐI <br> <span>KHÁC BIỆT</span></h1>
-                <p>Chào mừng bạn đến với STRIDELA – nơi sự tối giản gặp gỡ phong cách độc bản. 
-                    Chúng tôi tin rằng mỗi đôi giày không chỉ là phụ kiện, 
-                    mà là tuyên ngôn của sự tự do và cá tính. Với triết lý thiết kế tinh tế, 
-                    STRIDELA mang đến những dòng Sneaker chất lượng, hiện đại và khác biệt trong từng chi tiết. Hãy cùng chúng tôi bước những bước đi vững chãi, 
-                    khơi nguồn cảm hứng và khẳng định chất riêng của chính bạn.</p>
-                <button class="btn-buy">MUA NGAY</button>
-            </div>
-            <div class="hero-images">
-                <div class="img-box box-1"><img src="https://i.pinimg.com/736x/a4/4b/09/a44b094bf86005f48adf1c4f1f9ee107.jpg" alt="Giày 1"></div>
-                <div class="img-box box-2"><img src="https://i.pinimg.com/736x/82/57/cf/8257cf6245ca60d1e86a83e4eeb663a2.jpg" alt="Giày 2"></div>
-            </div>
-        </section>
-            <div class="collection-header">
-                 <h2> &nbsp&nbsp  Bộ sưu tập ★</h2>
-            <p class="subtitle"> &nbsp&nbsp&nbsp&nbsp  ≡ Những mẫu giày được yêu thích nhất</p>
-            </div>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <!-- Logo -->
+            <div class="logo">STRIDELA</div>
             
-            <div class="product-grid">
-                <div class="product-item large">
-                    <img src="https://i.pinimg.com/1200x/14/b6/79/14b679a759ad767b358c51833a687484.jpg" width="200" height="450" alt="Air Jordan 1">
-                    <div class="product-info">
-                        <h3>Air Jordan 1</h3>
-                        <p>Không chỉ là một đôi giày, Air Jordan 1 là khởi đầu của một đế chế...</p>
-                    </div>
-                </div>
-                <div class="product-item">
-                    <img src="https://i.pinimg.com/webp/1200x/a2/c2/55/a2c25532272b79b776be5e106833091f.webp" alt="Nike Air Force 1">
-                    <h3>Nike Air Force 1</h3>
-                </div>
-                <div class="product-item">
-                    <img src="https://i.pinimg.com/736x/8d/2e/ce/8d2ecee9a4113ca62c7399f2c9f932dc.jpg" width="200" height="500" alt="Adidas Samba">
-                    <h3>Adidas Samba</h3>
-                </div>
-                <div class="product-item">
-                    <img src="https://i.pinimg.com/736x/1d/95/1b/1d951be921d2f83ad320a8d19a0944ff.jpg" alt="Adidas Samba">
-                </div>
-                 <div id="right">
-                        <h3>Converse Chuck Taylor</h3>
-                    </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-container">
-            <div class="subscribe">
-                <h4>Đăng ký nhận tin</h4>
-                <div class="form-group">
-                    <input type="email" placeholder="Nhập email của bạn ở đây">
-                    <button>Đăng ký</button>
-                </div>
-            </div>
-            <div class="social">
-                <h4>Kết nối với chúng tôi</h4>
-                <div class="icons"> Instagram | Facebook | Twitter </div>
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <a href="#" class="nav-link"><b>Trang chủ</b></a>
+                <a href="#" class="nav-link"><b>Cửa hàng</b></a>
+                <a href="#" class="nav-link"><b>Về chúng tôi</b></a>
+            </nav>
+            
+            <!-- Right side buttons -->
+            <div class="header-actions">
+                <button class="icon-btn"><img src="/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""></button>
+                <button class="cta-btn"><b>MUA NGAY</b></button>
+                <button class="cart-btn"> <img src="/shopping_cart_checkout_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" width="20" height="20" alt=""> Giỏ hàng</button>
             </div>
         </div>
-        <p class="copyright">© 2026 STRIDELA. Mọi quyền được bảo lưu.</p>
-    </footer>
+    </header>
 
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Left Column: Text -->
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        BƯỚC ĐI<br>
+                        <span class="blue-text">KHÁC BIỆT</span>
+                    </h1>
+                    
+                    <p class="hero-description" style="font-size: 20px;">
+                        Chào mừng bạn đến với STRIDELA – nơi sự tối ưu giải pháp gỡ 
+                        phong cách, độc bản. Chúng tôi tin rằng mỗi đôi giày không 
+                        chỉ là một sản phẩm, mà còn là câu chuyện về cá tính, sở 
+                        triết lý thiết kế tâm tế. STRIDELA mang đến những dòng 
+                        Sneaker chất lượng, hiện đại với khác biệt trong từng chi tiết. 
+                        Hãy cùng chúng tôi bước những bước đi vững chắc, khơi 
+                        nguồn cảm hứng và khẳng định chất riêng của chính bạn.
+                    </p>
+                    
+                    <h2 class="collection-title">Bộ sưu tập ★</h2>
+                    <p class="collection-subtitle" style="font-size: 18px;">≡ Những mẫu giày được yêu thích nhất</p>
+                </div>
+                
+                <!-- Right Column: Overlapping Images -->
+                <div class="hero-images">
+                    <div class="image-card image-top">
+                        <img src="https://images.unsplash.com/photo-1603802199870-ac76f5733c11?w=600" alt="Person holding sneakers">
+                    </div>
+                    <div class="image-card image-bottom">
+                        <img src="https://images.unsplash.com/photo-1628195762562-2a46a7071049?w=600" alt="Hands holding striped shoes">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Collection Section -->
+    <section class="products">
+        <div class="container">
+            <!-- Product 1: Air Jordan 1 (Image Left) -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1761330461729-6e5aacbf11b8?w=400" alt="Air Jordan 1">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Air Jordan 1</h3>
+                    <p class="product-description">
+                        Được tạo ra bởi huyền thoại bóng rổ, Air Jordan 1 là khởi đầu của một đế chế. 
+                        Với thiết kế cao cổ, mạnh mẽ, Jordan 1 không chỉ thoả mãn nhu cầu thể thao và 
+                        thời trang cực kỳ cao, mà còn là biểu tượng của sự dũng cảm và bạo dạn. Với logo 
+                        bay nổi bật và màu sắc đặc trưng, mỗi đôi Jordan 1 mang một lần không gian riêng 
+                        cập với cá tính không thể lẫn với bất kỳ làm lại.
+                    </p>
+                    <a href="#thong-bao" class="btn-detail" > -> Nhấp vào để xem chi tiết</a>
+                    <div id="thong-bao" class="modal-overlay">
+                        <div class="modal-content">
+                            <h3>Giá tiền sản phẩm</h3>
+                            <p>2.500.000 VND</p>
+                            <a href="#" class="btn-close">Đóng lại</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Nike Air Force 1 (Image Right) -->
+            <div class="product-card product-reverse">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1587673680532-3f73c67c4abd?w=400" alt="Nike Air Force 1">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Nike Air Force 1</h3>
+                    <p class="product-description">
+                        Không cần quá nhiều chi tiết để trở thành một huyền thoại. Đó là chính Nike Air Force 1. 
+                        Đã xuất hiện hoàn hảo giữa đời từ năm 1982, mẫu giày này vẫn giữ nguyên sức hút nhờ thiết kế 
+                        sơn khoản đơn giản đầy tinh tế. Mỗi đôi giày không chỉ để đi mà mà đế trắng đanh sang chảnh 
+                        và da cao cấp. Từ trường phố đến sàn diễn.
+                    </p>
+                    <a href="#thong-bao2" class="btn-detail"> -> Nhấp vào để xem chi tiết</a>
+                    <div id="thong-bao2" class="modal-overlay">
+                        <div class="modal-content">
+                            <h3>Giá tiền sản phẩm</h3>
+                            <p>2.420.000 VND</p>
+                            <a href="#" class="btn-close">Đóng lại</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Adidas Samba (Image Right) -->
+            <div class="product-card product-reverse">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1761972693261-57adf95011d6?w=400" alt="Adidas Samba">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Adidas Samba</h3>
+                    <p class="product-description">
+                        Không phô trương, không cầu kỳ. Adidas Samba chỉ cần giữ kiềm sự đơn giản thuần túy, 
+                        vẫn mang đậm chất văn hoá đường phố. Ba sọc kinh điển và đế cao su khiến đôi giày này 
+                        trở nên hoàn hảo về mặt thẩm mỹ đẹp nhất cái tôi giày vùa mang nét hoài cổ (retro).
+                    </p>
+                     <a href="#thong-bao3"class="btn-detail" > -> Nhấp vào để xem chi tiết</a>
+                    <div id="thong-bao3" class="modal-overlay">
+                        <div class="modal-content">
+                            <h3>Giá tiền sản phẩm</h3>
+                            <p>1.800.000 VND</p>
+                            <a href="#" class="btn-close">Đóng lại</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: Converse Chuck Taylor (Image Left) -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1597350593642-08a98ed51a42?w=400" alt="Converse Chuck Taylor">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Converse Chuck Taylor</h3>
+                    <p class="product-description">
+                        Hơn một thế kỷ tồn tại, Chuck Taylor vẫn đứng vững như một biểu tượng vĩnh cửu không bao giờ 
+                        lỗi mốt. Chất liệu vải canvas cùng phong cách cao cổ kinh điển đã biến đôi giày này thành một 
+                        "tổ giấy trắng", cho phép bạn tự do tự định nghĩa cá tính và phong cách riêng. Hàng triệu bộ 
+                        kỳ đại ngại lại nơi, Chuck Taylor vẫn liên tục tồn tại định nghĩa chính là nhất của phong cách 
+                        phóng khoáng.
+                    </p>
+                     <a href="#thong-bao4" class="btn-detail"> -> Nhấp vào để xem chi tiết</a>
+                    <div id="thong-bao4" class="modal-overlay">
+                        <div class="modal-content">
+                            <h3>Giá tiền sản phẩm</h3>
+                            <p>1.200.000 VND</p>
+                            <a href="#" class="btn-close">Đóng lại</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Newsletter and Social Media -->
+            <div class="footer-content">
+                <!-- Newsletter Section -->
+                <div class="newsletter">
+                    <h3 class="footer-title">Đăng ký nhận tin</h3>
+                    <p class="footer-text">Nhận thông tin về sản phẩm mới và ưu đãi đặc biệt</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Nhập email của bạn" class="email-input">
+                        <button class="subscribe-btn">Đăng ký</button>
+                    </div>
+                </div>
+                
+                <!-- Social Media Section -->
+                <div class="social-media">
+                    <h3 class="footer-title">Kết nối với chúng tôi </h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"> <img src="https://i.pinimg.com/webp/736x/8c/50/89/8c50893f510ae4bf4a0094d71d8fa674.webp" width="40" height="40" alt="insta"></a>
+                        <a href="#" class="social-icon"><img src="https://i.pinimg.com/1200x/9c/ee/cc/9ceecc970fe99feb2ea4bd948cab70e7.jpg" width="40" height="40" alt="insta"></a>
+                        <a href="#" class="social-icon"><img src="https://i.pinimg.com/736x/2b/79/dc/2b79dc49684a624276615fd29f103915.jpg" width="40" height="40" alt="insta"></a>
+                        <a href="#" class="social-icon"><img src="https://i.pinimg.com/736x/cc/31/6f/cc316f97197528e5e26e613a93ab16a4.jpg" width="40" height="40" alt="insta"></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="copyright">
+                <p>© 2026 STRIDELA - Mọi quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
