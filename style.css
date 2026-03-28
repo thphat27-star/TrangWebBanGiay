@@ -1,0 +1,142 @@
+/* Thiết lập chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.btn-buy{
+    font-family: 'Times New Roman', Times, serif;
+}
+.logo{
+    font-size: 20px;
+    
+}
+
+body {
+    background-color: #5f41418b; /* Màu nền xám nhạt như ảnh */
+    color: #333;
+    font-family: 'Judson', serif;
+
+}
+#right {
+    height: 50px;
+    width: 100;
+    float: right;
+}
+/* Header */
+header {
+    background-color: rgba(131, 108, 61, 0.566);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+    align-items: center;
+    
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    padding: 10px 5%;
+    min-height: 80vh;
+}
+
+.hero-content {
+    flex: 1;
+    font-size: 20px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 5px;  
+    line-height: 1.2;      
+    text-transform: uppercase;
+    
+}
+
+.hero-content span {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 5px;  
+    line-height: 1.2;      
+    text-transform: uppercase;
+    color: rgba(42, 128, 128, 0.71);
+    
+}
+
+.btn-buy {
+    background: #1a1a1a;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* Bố cục ảnh Hero (Quan trọng) */
+.hero-images {
+    flex: 1;
+    position: relative;
+}
+
+.img-box {
+    position: absolute;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.box-1 { width: 300px; top: 0; left: 50px; z-index: 2; }
+.box-2 { width: 350px; top: 100px; right: 0; z-index: 1; }
+
+.img-box img { width: 100%; display: block; }
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 50px 5%;
+}
+
+.product-item img {
+    width: 100%;
+    border-radius: 15px;
+    background: #fff;
+}
+
+/* Footer */
+footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 50px 5% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+.form-group input {
+    background: #333;
+    border: none;
+    padding: 10px;
+    color: white;
+    width: 250px;
+}
+
+.collection-header
+{
+    font-size: 18px;
+    
+}
